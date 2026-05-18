@@ -1,0 +1,79 @@
+/* Pengaturan Umum */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #ca9e9e;
+    color: #5c1313;
+}
+
+header {
+    background-color: #062443;
+    color: rgb(113, 58, 58);
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: rgb(104, 7, 7);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+    margin: 20px auto;
+    background: rgb(247, 189, 189);
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Tata Letak Biodata */
+.biodata-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Tata Letak Galeri (Rapi Menggunakan Grid/Flex) */
+.gallery-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.gallery-container img {
+    width: 31%; /* Membagi ruang agar 3 gambar muat sejajar */
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
